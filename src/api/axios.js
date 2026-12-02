@@ -1,10 +1,10 @@
 import axios from 'axios'
 
 export default axios.create({
-    baseURL: 'http://localhost:3000/api'
+    baseURL: 'https://authentication-rzfd.onrender.com/api'
 })
 export const axiosPrivate = axios.create({
-    baseURL: 'http://localhost:3000/api',
+    baseURL: 'https://authentication-rzfd.onrender.com/api',
     headers: { 'Content-Type': 'application/json' },
     withCredentials: true
 })
